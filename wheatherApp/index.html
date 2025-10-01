@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="spinner.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <title>Wheather App</title>
+</head>
+
+<body>
+
+    <div id="loading-spinner" style="display: none;">
+        <div class="spinner"></div>
+    </div>
+    <div class="container">
+
+        <div class="left">
+            <div class="input">
+                <input type="text" id="input_city" placeholder="Enter City or Zip">
+                <button class="s_btn"> search</button>
+            </div>
+
+            <div class="w-container">
+                <h2>Currect Wheather</h2>
+                <h2 class="date"></h2>
+                <div class="w-report">
+
+                    <div id="w_icon"> <img id="icon" src="" alt=""></div>
+                    <div id="w-content">
+                        <p class="city">Patna</p>
+                        <p id="temp">22'c</p>
+                        <p class="feels">Feels like 40'c</p>
+                        <p class="last-update">Last Update on :</p>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="forecast-conatiner">
+                <h3>Hourly Forecast</h3>
+                <div class="f-report">
+
+                   
+
+
+
+
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="right">
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+</body>
+
+</html>

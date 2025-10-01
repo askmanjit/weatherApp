@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+
+    /* font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    color: white; */
+}
+
+body {
+    background: #2D2D30;
+}
+
+.container {
+    max-width: 950px;
+    height: 600px;
+    margin: 30px auto;
+    /* From https://css.glass */
+    background-color: #282727;
+
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.7);
+    /* glow */
+    backdrop-filter: blur(2.6px);
+    -webkit-backdrop-filter: blur(2.6px);
+    padding: 20px;
+    border: 1px solid skyblue;
+}
+
+.fa-solid {
+    color: rgb(221, 223, 184);
+    /* icon color */
+    text-shadow: 0 0 10px rgb(183, 189, 135), 0 0 20px rgb(143, 166, 196);
+    font-size: 150px;
+    background: transparent;
+    width: fit-content;
+}
+
+.left {
+    width: 60%;
+    padding: 20px;
+    background-color: #636367;
+    border-radius: 20px;
+
+
+}
+
+#input_city {
+    width: 70%;
+    height: 30px;
+    color: black;
+    outline: none;
+    padding-left: 5px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+}
+
+
+.s_btn {
+    padding: 10px;
+    width: 100px;
+    color: rgb(28, 26, 26);
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+
+}
+
+.w-container h2 {
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.w-report {
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.city {
+    color: rgb(205, 221, 210);
+    font-size: 30px;
+}
+
+#temp {
+    font-size: 50px;
+    color: aqua;
+}
+
+#icon {
+    width: 150px;
+}
+
+.forecast-conatiner {
+    margin-top: 50px;
+    width: 100%;
+    /* overflow: hidden; */
+    position: relative;
+    /* background: #f7f7f7; */
+    padding: 10px;
+}
+
+
+.f-report {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    /* flex-wrap: nowrap;
+    overflow: hidden; */
+
+
+}
+
+.f-card {
+    min-width: 90px;
+    border: 1px solid gold;
+    text-align: center;
+    padding: 5px;
+
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgb(183, 189, 135), 0 0 20px rgb(143, 166, 196);
+}
+
+.f-content {
+    margin-top: ;
+}
+
+.f-temp {
+    margin-top: -10px;
+}
